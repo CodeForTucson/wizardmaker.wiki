@@ -1,2 +1,3 @@
-Now that we will be designing and coding something. I will take some status from and Slack channel and copy it here and keep track of what is happening to the project here.
+Now that I have put the code for the new prototype in the repository I have to learn how to use Git. I'll work on that for the next day or so before I can contribute.
+
 
